@@ -1,0 +1,9 @@
+torch
+diffusers>=0.33.0
+transformers
+accelerate
+fastapi
+uvicorn
+python-multipart
+imageio[ffmpeg]
+ftfy
